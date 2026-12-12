@@ -1076,6 +1076,15 @@ local function AddOtherGameplay(gppnl)
     local gprdpi = xlib.makecheckbox { label = "ttt_ragdoll_pinning_innocents (def. 0)", repconvar = "rep_ttt_ragdoll_pinning_innocents", parent = gpogslst }
     AddToList(gprdpi, gpogslst)
 
+    local gprdpj = xlib.makeslider { label = "ttt_ragdoll_pinning_jesters (def. -1)", min = -1, max = 1, repconvar = "rep_ttt_ragdoll_pinning_jesters", parent = gpogslst }
+    AddToList(gprdpj, gpogslst)
+
+    local gprdpm = xlib.makeslider { label = "ttt_ragdoll_pinning_monsters (def. -1)", min = -1, max = 1, repconvar = "rep_ttt_ragdoll_pinning_monsters", parent = gpogslst }
+    AddToList(gprdpm, gpogslst)
+
+    local gprdpid = xlib.makeslider { label = "ttt_ragdoll_pinning_independents (def. -1)", min = -1, max = 1, repconvar = "rep_ttt_ragdoll_pinning_independents", parent = gpogslst }
+    AddToList(gprdpid, gpogslst)
+
     local gpdne = xlib.makecheckbox { label = "ttt_death_notifier_enabled (def. 1)", repconvar = "rep_ttt_death_notifier_enabled", parent = gpogslst }
     AddToList(gpdne, gpogslst)
 
