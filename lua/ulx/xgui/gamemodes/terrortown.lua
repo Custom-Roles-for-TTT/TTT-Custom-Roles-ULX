@@ -1583,6 +1583,9 @@ local function AddMiscModule()
     local misccskttp = xlib.makecheckbox { label = "ttt_corpse_search_killer_team_text_plain (def. 0)", repconvar = "rep_ttt_corpse_search_killer_team_text_plain", parent = misclst }
     AddToList(misccskttp, misclst)
 
+    local misccspt = xlib.makecheckbox { label = "ttt_corpse_search_player_team (def. 0)", repconvar = "rep_ttt_corpse_search_player_team", parent = misclst }
+    AddToList(misccspt, misclst)
+
     local misccswa = xlib.makecheckbox { label = "ttt_corpse_search_weapon_ammo (def. 0)", repconvar = "rep_ttt_corpse_search_weapon_ammo", parent = misclst }
     AddToList(misccswa, misclst)
 
