@@ -1583,6 +1583,9 @@ local function AddMiscModule()
     local misccskttp = xlib.makecheckbox { label = "ttt_corpse_search_killer_team_text_plain (def. 0)", repconvar = "rep_ttt_corpse_search_killer_team_text_plain", parent = misclst }
     AddToList(misccskttp, misclst)
 
+    local misccswa = xlib.makecheckbox { label = "ttt_corpse_search_weapon_ammo (def. 0)", repconvar = "rep_ttt_corpse_search_weapon_ammo", parent = misclst }
+    AddToList(misccswa, misclst)
+
     --Disable Features
     local dfclp = vgui.Create("DCollapsibleCategory", miscpnl)
     dfclp:SetLabel("Disable Features")

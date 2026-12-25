@@ -219,6 +219,7 @@ local function init()
         CreateReplicatedWritableCvar("ttt_corpse_search_killer_team_text_independent")
         CreateReplicatedWritableCvar("ttt_corpse_search_killer_team_text_jester")
         CreateReplicatedWritableCvar("ttt_corpse_search_killer_team_text_plain")
+        CreateReplicatedWritableCvar("ttt_corpse_search_weapon_ammo")
         CreateReplicatedWritableCvar("ttt_color_mode_override")
         CreateReplicatedWritableCvar("ttt_spectators_see_roles")
 
